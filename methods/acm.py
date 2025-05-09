@@ -20,7 +20,7 @@ from copy import deepcopy
 import json
 # from scipy.stats import entropy
 
-from acm_utils.utils import *
+from utils.utils import *
 
 
 def get_models(finetuned_model_names, pretrained_model_name):
